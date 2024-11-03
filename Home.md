@@ -21,3 +21,7 @@ FMOS is a OS simulation webside where u can store files run programms install pr
 ## what are the developer functions?
 
 there are different developer commands that u can use `app(url)` wich will show a url or ur choice in an iframe usage `app(''https://fabischau1.github.io/FMOS/)` or `showError(message)` wich will show an custom error usage: `showError('Custom Error')` or `CreateFile(FolderPath, FileName, FileContent)` wich will create a file in the path u specify and also `exedir(FolderPathExecution, fileName)` wich will execute a file in a dir
+
+## whats the url?
+
+the url is [FMOS](https://fabischau1.github.io/FMOS/)
